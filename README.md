@@ -12,6 +12,8 @@ Clone o projeto
 
 Acesse a pasta do projeto e abra o arquivo `.pbix` com o Power BI 
 
+## Preview da Dashboard
+
 ![Principais Insights](image1.png)
 ![Análise de Lucro](image2.png)
 ![Insights de Desempenho](image3.png)
