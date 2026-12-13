@@ -1,6 +1,6 @@
 # Análise de Vendas com Power BI e SQL
 
-Dashboard em Power BI para analisar vendas por **mercado, cliente, produto e período**, com um banco MySQL equivalente que reproduz os mesmos números via SQL.
+Dashboard em Power BI para analisar vendas por **mercado, cliente, produto e período**.
 
 ![Principais Insights](image1.png)
 ![Análise de Lucro](image2.png)
