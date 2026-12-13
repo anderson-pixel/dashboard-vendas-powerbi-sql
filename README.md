@@ -2,6 +2,16 @@
 
 Dashboard em Power BI para analisar vendas por **mercado, cliente, produto e período**.
 
+## Executar localmente
+
+Clone o projeto
+
+```
+  git clone https://github.com/anderson-pixel/dashboard-vendas-powerbi-sql
+```
+
+Acesse a pasta do projeto e abra o arquivo `.pbix` com o Power BI 
+
 ![Principais Insights](image1.png)
 ![Análise de Lucro](image2.png)
 ![Insights de Desempenho](image3.png)
